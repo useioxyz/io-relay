@@ -1,0 +1,15 @@
+io_api_url = "https://api.useio.xyz"
+
+# [telegram]
+# token = "123456:ABC-DEF1234ghikl"
+# bot_username = "io_relay_bot"
+
+# [whatsapp]
+# phone_number_id = "123456789"
+# access_token = "EAA..."
+
+# [signal]
+# phone_number = "+1234567890"
+
+# [discord]
+# token = "MTIz..."
